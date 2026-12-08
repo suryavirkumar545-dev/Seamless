@@ -1,0 +1,3 @@
+		<link rel="icon" type="image/x-icon" href="https://meta.miraheze.org/favicon.ico" />
+		<link rel="apple-touch-icon" href="https://meta.miraheze.org/apple-touch-icon.png" />
+			<a href="https://miraheze.org">
