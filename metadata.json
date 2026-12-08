@@ -1,0 +1,6 @@
+{
+  "name": "Novaflix",
+  "description": "A modern streaming and media center application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
